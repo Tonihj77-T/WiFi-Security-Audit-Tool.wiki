@@ -24,17 +24,6 @@
 <li>Place handshake files in the monitoring directory</li>
 <li>Review the security reports sent via email</li>
 </ol>
-<p>For detailed instructions, see the <a href="https://claude.ai/chat/Usage-Guide">Usage Guide</a>.</p>
-<h2>Documentation Navigation</h2>
-
-Section | Description
--- | --
-Introduction and Legal Notice | Overview and legal considerations for using the tool
-Installation and Configuration | How to install and configure the system
-Usage Guide | Instructions for using both components of the tool
-Technical Details | In-depth information about the system architecture
-Troubleshooting and Security | Help with common issues and best practices
-Contributing Guidelines and FAQ | How to contribute to the project and common questions
 
 
 <h2>Security Best Practices</h2>
@@ -46,7 +35,7 @@ Contributing Guidelines and FAQ | How to contribute to the project and common qu
 <li>Keep router firmware updated</li>
 <li>Disable WPS (Wi-Fi Protected Setup)</li>
 </ul>
-<p>For more detailed recommendations, see <a href="https://claude.ai/chat/Troubleshooting-and-Security">Troubleshooting and Security</a>.</p>
+
 <h2>License</h2>
 <p>This project is licensed under the GNU General Public License v3.0.</p></body></html># WiFi Security Audit Tool
 
